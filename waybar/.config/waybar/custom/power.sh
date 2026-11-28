@@ -11,7 +11,7 @@
 # - Give it exec priviledge, or chmod +x /path/to/power.sh
 # - Run it
 
-chosen=$(echo -e "[Cancel]\nLogout\nShutdown\nReboot\nSuspend\nLock" | rofi -dmenu -hover-select -me-select-entry '' -me-accept-entry MousePrimary -i)
+chosen=$(echo " Cancel\n Logout\n Shutdown\n Reboot\n Suspend\n Lock" | rofi -dmenu -hover-select -me-select-entry '' -me-accept-entry MousePrimary -i)
 
 if [[ $chosen = "Logout" ]]; then
 	swaymsg exit
