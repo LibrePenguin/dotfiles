@@ -47,7 +47,7 @@ gaps outer 5
 default_border pixel 6
 
 # Set the Wallpaper:
-output * bg $HOME/.config/sway/wallpapers/07.jpg fill
+output * bg $HOME/.config/sway/wallpapers/04.jpg fill
 
 # Set keyboard layout
 input "type:keyboard" {

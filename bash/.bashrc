@@ -66,9 +66,8 @@ HISTFILESIZE=2000
 #fi
 
 # Some aliases
-# pacman package manager
-alias update='sudo pacman -Syu'
-alias install='sudo pacman -S'
+# apt package manager
+alias update='sudo apt update && sudo apt full-upgrade && flatpak update'
 
 # Adding color
 alias ls="lsd -lah --group-dirs first"
@@ -76,7 +75,7 @@ alias grep="grep --color=auto"
 
 # Emacs
 alias emacs="emacsclient -c -a 'emacs'"
-alias em="emacs -nw"
+alias em="emacsclient -t"
 
 # git
 alias addall="git add ."
