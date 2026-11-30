@@ -29,7 +29,7 @@ set $background #332b2b
 set $color_urgent #fb4934
 set $text_color #ffffff
 set $title_bg_unfocused #666666
-set $title_outline_active #0e844e
+set $title_outline_active #89b4fa
 set $title_outline_unfocused #332b2b
 
 # Set Colors:           Border                   Background          Text          Indicator             Child Border
@@ -47,7 +47,7 @@ gaps outer 5
 default_border pixel 6
 
 # Set the Wallpaper:
-output * bg $HOME/.config/sway/wallpapers/04.jpg fill
+output * bg $HOME/.config/sway/wallpapers/07.jpg fill
 
 # Set keyboard layout
 input "type:keyboard" {
