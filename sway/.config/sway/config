@@ -13,6 +13,7 @@
 # pressing Super + Shift + C.                                                      #
 #==================================================================================#
 # AUTOSTART PROGRAMS
+exec --no-startup-id autotiling
 exec nm-applet
 exec /usr/bin/emacs --daemon
 exec foot --server
